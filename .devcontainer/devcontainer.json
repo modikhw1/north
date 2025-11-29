@@ -1,0 +1,21 @@
+{
+    "name": "Unity Development",
+    "image": "mcr.microsoft.com/devcontainers/dotnet:0-6.0",
+    "features": {
+        "ghcr.io/devcontainers/features/git:1": {},
+        "ghcr.io/devcontainers/features/github-cli:1": {}
+    },
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-dotnettools.csharp",
+                "unity.unity-debug"
+            ],
+            "settings": {
+                "omnisharp.useModernNet": false
+            }
+        }
+    },
+    "postCreateCommand": "echo 'Unity development environment ready'",
+    "remoteUser": "vscode"
+}
